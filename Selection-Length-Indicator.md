@@ -4,6 +4,8 @@
 
 * This implementation is applicable for eclipse 2018-12 win64
 
+Pugins modified: 
+* org.eclipse.ui.workbench.texteditor
 
 Sources modified:
 * EditorMessages.properties
