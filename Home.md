@@ -14,9 +14,9 @@ Properties Text Editor:
 
 * Applicable to any text editor that extends **org.eclipse.ui.texteditor.AbstractTextEditor**
 
-Pugins modified: 
+## Pugins modified: 
 * org.eclipse.ui.workbench.texteditor
 
-Sources modified:
+## Sources modified:
 * EditorMessages.properties
 * AbstractTextEditor.java
