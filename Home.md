@@ -12,7 +12,7 @@ Properties Text Editor:
 
 * This implementation is applicable for eclipse 2018-12 win64
 
-* Applicable to any text editor that extends **AbstractTextEditor**
+* Applicable to any text editor that extends **org.eclipse.ui.texteditor.AbstractTextEditor**
 
 Pugins modified: 
 * org.eclipse.ui.workbench.texteditor
